@@ -15,18 +15,18 @@
   },
   "dependencies": {
     "@nuxt/content": "^3.16.2",
-    "@nuxt/image": "^2.2.0",
+    "@nuxt/image": "^2.2.1",
     "@vercel/analytics": "^2.0.1",
-    "@vercel/speed-insights": "^2.0.0",
-    "nuxt": "^4.6.2"
+    "@vercel/speed-insights": "^2.1.0",
+    "nuxt": "^4.6.4"
   },
   "devDependencies": {
     "@nuxt/eslint": "^1.17.0",
-    "@types/node": "^26.6.5",
-    "eslint": "^10.13.0",
+    "@types/node": "^26.6.6",
+    "eslint": "^10.14.0",
     "eslint-config-prettier": "^10.1.8",
     "prettier": "^3.9.10",
-    "sass": "^1.106.1",
-    "vue-tsc": "^3.3.13"
+    "sass": "^1.108.1",
+    "vue-tsc": "^3.3.14"
   }
 }
