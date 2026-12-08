@@ -4,7 +4,7 @@ export default defineNuxtConfig({
   app: {
     pageTransition: { name: "page", mode: "out-in" },
   },
-  compatibilityDate: "2026-11-07",
+  compatibilityDate: "2026-12-08",
   content: {
     build: {
       markdown: {
@@ -32,9 +32,4 @@ export default defineNuxtConfig({
     "@vercel/analytics",
     "@vercel/speed-insights",
   ],
-  vite: {
-    optimizeDeps: {
-      include: ["@vue/devtools-core", "@vue/devtools-kit"],
-    },
-  },
 });
